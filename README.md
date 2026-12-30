@@ -1,8 +1,8 @@
 # Reverse Lines Entry
 
 [![make.fun bounty](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
-[![rank](https://make.fun/badge/rendelsu/reverse-lines-entry-20261230/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
-[![reward](https://make.fun/badge/rendelsu/reverse-lines-entry-20261230/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/rendelsu/reverse-lines-entry-20261230/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/rendelsu/reverse-lines-entry-20261230/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
 
 Entry for the make.fun bounty "First to pass: reverse the lines of a file".
 The Node 22 program in `main.ts` reads a text file and writes the same text
